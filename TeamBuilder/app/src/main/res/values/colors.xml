@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lavender">#C9B6EC</color>
+    <color name="blush">#F8C8DC</color>
+    <color name="charcoal">#3B3B4A</color>
+    <color name="charcoal_soft">#7A7A8A</color>
+    <color name="bg">#FBF8FF</color>
+    <color name="card">#FFFFFF</color>
+</resources>

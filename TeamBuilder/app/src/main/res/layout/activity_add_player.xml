@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingTop="64dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppins"
+        android:text="Add New Player"
+        android:textColor="@color/charcoal"
+        android:textFontWeight="500"
+        android:textSize="26sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/poppins"
+        android:text="First Name"
+        android:textColor="@color/charcoal_soft"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etFirstName"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_input"
+        android:fontFamily="@font/poppins"
+        android:inputType="textCapWords"
+        android:maxLines="1"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/charcoal"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:fontFamily="@font/poppins"
+        android:text="Last Name"
+        android:textColor="@color/charcoal_soft"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etLastName"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_input"
+        android:fontFamily="@font/poppins"
+        android:inputType="textCapWords"
+        android:maxLines="1"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/charcoal"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:fontFamily="@font/poppins"
+        android:text="Position"
+        android:textColor="@color/charcoal_soft"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etPosition"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_input"
+        android:fontFamily="@font/poppins"
+        android:hint="G, F, or C"
+        android:inputType="textCapCharacters"
+        android:maxLines="1"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/charcoal"
+        android:textColorHint="@color/charcoal_soft"
+        android:textSize="16sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSubmitPlayer"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/poppins"
+        android:text="Submit"
+        android:textAllCaps="false"
+        android:textColor="@color/charcoal"
+        android:textSize="15sp"
+        app:backgroundTint="@color/lavender"
+        app:cornerRadius="16dp" />
+</LinearLayout>
